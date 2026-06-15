@@ -2,7 +2,7 @@
   "name": "wxgzh-platform",
   "version": "0.0.0",
   "private": true,
-  "description": "微信公众号第三方运营管理平台",
+  "description": "乐途云 — 微信公众号运营平台",
   "packageManager": "pnpm@11.4.0",
   "scripts": {
     "dev": "turbo dev",

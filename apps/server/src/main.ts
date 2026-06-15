@@ -59,8 +59,8 @@ async function bootstrap() {
 
   // Swagger 文档
   const config = new DocumentBuilder()
-    .setTitle('WXGZH Platform API')
-    .setDescription('微信公众号第三方运营管理平台 API 文档')
+    .setTitle('乐途云微信公众号运营平台 API')
+    .setDescription('乐途云 — 微信公众号运营平台 API 文档')
     .setVersion('1.0.0')
     .addBearerAuth()
     .addSecurityRequirements('bearer')
