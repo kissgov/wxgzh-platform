@@ -93,8 +93,8 @@ export default function LoginPage() {
     <div className="flex h-screen items-center justify-center bg-gradient-to-br from-blue-50 to-indigo-100">
       <Card style={{ width: 420 }} className="shadow-lg">
         <div className="mb-4 text-center">
-          <Title level={3}>WXGZH 运营平台</Title>
-          <Text type="secondary">微信公众号第三方管理平台</Text>
+          <Title level={3}>乐途云 微信公众号运营平台</Title>
+          {/* 副标题已合并到主标题, 避免重复 */}
         </div>
         <Tabs
           centered

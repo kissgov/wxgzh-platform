@@ -196,7 +196,7 @@ export default function MainLayout() {
           <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-blue-500 text-sm font-bold text-white">
             W
           </div>
-          {!collapsed && <span className="text-base font-semibold">WXGZH</span>}
+          {!collapsed && <span className="text-base font-semibold">乐途云</span>}
         </div>
         <Menu
           mode="inline"
