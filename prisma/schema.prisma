@@ -1403,3 +1403,62 @@ model PaymentConfig {
 
   @@map("payment_configs")
 }
+
+// ============================================================================
+// V2.1.0 AIGC tribe (Sprint 0 schema lock) — AigcArticle / Section / UsageLog
+// Spec: docs/superpowers/specs/2026-06-02-v2.1-direction-design.md §3.1
+// ============================================================================
+
+/// AIGC 生成的公众号文章草稿主表
+model AigcArticle {
+  id           String   @id @default(cuid())
+  tenantId     String
+  authorizerId String?
+  topic        String
+  style        String?
+  outline      Json
+  status       String   @default("drafting")
+  draftMediaId String?
+  scheduledAt  DateTime?
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  sections AigcArticleSection[]
+
+  @@index([tenantId, status])
+  @@index([tenantId, createdAt])
+}
+
+/// 文章分段 (text 或 image)
+model AigcArticleSection {
+  id        String  @id @default(cuid())
+  articleId String
+  article   AigcArticle @relation(fields: [articleId], references: [id], onDelete: Cascade)
+  order     Int
+  type      String
+  content   String?
+  imageUrl  String?
+  prompt    String
+  tokensIn  Int?
+  tokensOut Int?
+
+  @@unique([articleId, order])
+  @@index([articleId])
+}
+
+/// LLM / Image 用量计费日志
+model AigcUsageLog {
+  id         String   @id @default(cuid())
+  tenantId   String
+  articleId  String?
+  action     String
+  provider   String
+  tokensIn   Int?
+  tokensOut  Int?
+  imageCount Int?
+  costCny    Decimal  @db.Decimal(10, 4)
+  createdAt  DateTime @default(now())
+
+  @@index([tenantId, createdAt])
+  @@index([articleId])
+}
