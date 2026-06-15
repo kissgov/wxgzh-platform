@@ -1,3 +1,5 @@
+// E2E rebrand verification — grep-based, not HTTP-based
+// ============================================================================
 import * as fs from 'fs';
 import * as path from 'path';
 
