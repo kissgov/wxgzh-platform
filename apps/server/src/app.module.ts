@@ -42,6 +42,7 @@ import { MaterialModule } from './modules/material/material.module';
 import { MenuModule } from './modules/menu/menu.module';
 import { AnalyticsModule } from './modules/analytics/analytics.module';
 import { ContentModule } from './modules/content/content.module';
+import { CrmModule } from './modules/crm/crm.module';
 import { CampaignModule } from './modules/campaign/campaign.module';
 import { PaymentModule } from './modules/payment/payment.module';
 import { LlmModule } from './modules/llm/llm.module';
@@ -81,6 +82,7 @@ import { AgentModule } from './modules/agent/agent.module';
     MenuModule,
     AnalyticsModule,
     ContentModule,
+    CrmModule,
     CampaignModule,
     PaymentModule,
     LlmModule,
