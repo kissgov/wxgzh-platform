@@ -36,6 +36,7 @@ import { AuthModule } from './modules/auth/auth.module';
 import { TenantModule } from './modules/tenant/tenant.module';
 import { PlatformModule } from './modules/platform/platform.module';
 import { AccountModule } from './modules/account/account.module';
+import { AigcModule } from './modules/aigc/aigc.module';
 import { FollowerModule } from './modules/follower/follower.module';
 import { MessageModule } from './modules/message/message.module';
 import { MaterialModule } from './modules/material/material.module';
@@ -75,6 +76,7 @@ import { AgentModule } from './modules/agent/agent.module';
     TenantModule,
     PlatformModule,
     AccountModule,
+    AigcModule,
     FollowerModule,
     MessageModule,
     MaterialModule,
